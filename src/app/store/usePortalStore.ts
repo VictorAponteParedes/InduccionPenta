@@ -1,16 +1,13 @@
 import { create } from 'zustand'
 import { VISTA_PORTAL, type VistaPortal } from '../../types/portal'
 
+const RUTA_INDUCCION = '/induccion-penta-7492'
+
 const leerVistaInicial = (): VistaPortal => {
   if (typeof window === 'undefined') return VISTA_PORTAL.PRE_INGRESO
 
   const ruta = window.location.pathname.toLowerCase().replace(/\/+$/, '')
-  if (ruta === '/induccion') {
-    return VISTA_PORTAL.INDUCCION
-  }
-
-  const params = new URLSearchParams(window.location.search)
-  if (params.get('vista') === VISTA_PORTAL.INDUCCION) {
+  if (ruta === RUTA_INDUCCION) {
     return VISTA_PORTAL.INDUCCION
   }
 
