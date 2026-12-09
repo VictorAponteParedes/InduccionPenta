@@ -10,7 +10,7 @@ export const SeccionOficinaAzeta = () => {
         <EncabezadoSeccion
           etiqueta="Somos AZETA"
           titulo="¿Quiénes Somos?"
-          subtitulo="Somos una desarrolladora, administradora, comercializadora y operadora de centros urbanos comerciales de AZETA, grupo económico con más de 70 años de experiencia en diferentes sectores de la economía."
+          subtitulo="Somos una desarrolladora, administradora, comercializadora y operadora de centros urbanos comerciales de Grupo AZETA, un grupo económico con más de 70 años de trayectoria y experiencia en diversos sectores de la economía. A través de nuestras unidades de negocio, impulsamos espacios que conectan personas, marcas y experiencias, contribuyendo al desarrollo comercial y urbano de las comunidades donde estamos presentes."
         />
 
         <motion.div
