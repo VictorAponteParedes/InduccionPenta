@@ -48,9 +48,10 @@ export const HeroPreIngreso = () => {
             transition={{ duration: 0.65, delay: 0.4 }}
             className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-[#133263]/85 sm:text-lg"
           >
-            Nos encanta que formes parte del equipo y queremos que tu primer día sea increíble.
-            Aquí tenés todo lo que te espera, las ubicaciones clave y la documentación que vas a
-            necesitar para arrancar con todo esta nueva aventura con nosotros.
+            Te damos la bienvenida a nuestro equipo. Hemos preparado esta guía con información
+            relevante para tu incorporación, incluyendo ubicaciones importantes, documentación
+            requerida y detalles sobre tu primer día. Queremos acompañarte en este inicio y hacer
+            que tu experiencia sea lo más sencilla y agradable posible.
           </motion.p>
 
           <motion.div

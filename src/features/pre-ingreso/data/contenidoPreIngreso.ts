@@ -60,7 +60,7 @@ export const INFO_EXAMEN_MEDICO: InfoExamenMedico = {
   modalidad: 'Se atiende por orden de llegada. Los resultados se envían directamente a Penta.',
   direccion: 'Avda. Brasilia N° 355 casi El Dorado, Asunción',
   urlMaps:
-    'https://www.google.com/maps/search/?api=1&query=Clinica+EPEM+Avda+Brasilia+355+casi+El+Dorado+Asuncion',
+    'https://www.bing.com/maps?&mepi=0~~Embedded~Address_Link&ty=18&q=EPEM&ss=ypid.YNB39F08D027D8A2ED&ppois=-25.289113998413086_-57.60260009765625_EPEM_YNB39F08D027D8A2ED~&cp=-25.289114~-57.6026&v=2&sV=1&FORM=MPSRPL',
 }
 
 export const DOCUMENTOS_ENTREGA: readonly DocumentoEntrega[] = [
