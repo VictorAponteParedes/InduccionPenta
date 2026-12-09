@@ -8,14 +8,14 @@ import {
 export const UNIDADES_PENTA: readonly UnidadPenta[] = [
   {
     numero: 1,
-    nombre: 'Shopping Mariscal',
+    nombre: 'Mariscal',
     categoria: CATEGORIA_UNIDAD.CENTROS_COMERCIALES,
     descripcion: 'Referente urbano, comercial y gastronómico en el corazón de Villa Morra.',
     destacado: true,
   },
   {
     numero: 2,
-    nombre: 'Shopping Mariano',
+    nombre: 'Mariano',
     categoria: CATEGORIA_UNIDAD.CENTROS_COMERCIALES,
     descripcion: 'Centro comercial integral con fuerte cercanía a la comunidad.',
     destacado: true,

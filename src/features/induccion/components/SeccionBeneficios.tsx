@@ -5,6 +5,7 @@ import {
   Baby,
   BookOpen,
   Cake,
+  Dumbbell,
   Gem,
   HeartPulse,
   ShieldCheck,
@@ -41,6 +42,8 @@ const renderIconoBeneficio = (icono: BeneficioItem['icono']): ReactNode => {
       return <Gem className={clase} />
     case 'stethoscope':
       return <Stethoscope className={clase} />
+    case 'dumbbell':
+      return <Dumbbell className={clase} />
   }
 }
 

@@ -66,7 +66,16 @@ export interface BeneficioItem {
   titulo: string
   destacado: string
   descripcion: string
-  icono: 'cake' | 'heart' | 'book' | 'award' | 'baby' | 'shield' | 'rings' | 'stethoscope'
+  icono:
+    | 'cake'
+    | 'heart'
+    | 'book'
+    | 'award'
+    | 'baby'
+    | 'shield'
+    | 'rings'
+    | 'stethoscope'
+    | 'dumbbell'
 }
 
 export interface HitoCompensacion {

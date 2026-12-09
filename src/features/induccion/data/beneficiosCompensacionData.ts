@@ -114,6 +114,13 @@ export const BENEFICIOS_PENTA: readonly BeneficioItem[] = [
       'Acompañamiento económico por fallecimiento de padres, hijos, cónyuges, hermanos y abuelos.',
     icono: 'shield',
   },
+  {
+    titulo: 'Convenios con Gimnasios',
+    destacado: 'Tarifas preferenciales',
+    descripcion:
+      'Acceso a convenios corporativos con gimnasios para acompañar tu salud y bienestar físico.',
+    icono: 'dumbbell',
+  },
 ]
 
 export const LICENCIAS_LEGALES: readonly BeneficioItem[] = [
