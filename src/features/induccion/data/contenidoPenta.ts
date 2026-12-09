@@ -1,0 +1,14 @@
+export {
+  BENEFICIOS_PENTA,
+  HITOS_COMPENSACION,
+  INFO_GENERAL,
+  LICENCIAS_LEGALES,
+  MESES_ANIO,
+} from './beneficiosCompensacionData'
+export {
+  PERFIL_LIDERES,
+  PILARES_PENTA,
+  SECCIONES_INDUCCION,
+  TARJETAS_IDENTIDAD,
+} from './culturaData'
+export { GERENTE_GENERAL, MIEMBROS_ORGANIGRAMA, UNIDADES_PENTA } from './ecosistemaData'
