@@ -37,7 +37,7 @@ export const UNIDADES_PENTA: readonly UnidadPenta[] = [
   {
     numero: 5,
     nombre: 'PIP',
-    categoria: CATEGORIA_UNIDAD.OFICINAS_MIXTO,
+    categoria: CATEGORIA_UNIDAD.EVENTOS_ESPECIALES,
     descripcion: 'Desarrollo inmobiliario y empresarial con infraestructura de primer nivel.',
   },
   {
