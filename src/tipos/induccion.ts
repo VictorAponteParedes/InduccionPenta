@@ -1,6 +1,14 @@
+export type VistaPortal = 'pre-ingreso' | 'induccion'
+
 export interface SeccionNav {
   id: string
   etiqueta: string
+}
+
+export interface DocumentoEntrega {
+  id: string
+  nombre: string
+  formato: 'Original' | 'Fotocopia'
 }
 
 export interface TarjetaIdentidad {
