@@ -84,7 +84,9 @@ export const BarraNavegacion = ({
           <LogoPenta tamanio="sm" />
         </button>
 
-        <SelectorVistaPortal vistaActiva={vistaActiva} alCambiarVista={cambiarVista} />
+        <div className="hidden sm:block">
+          <SelectorVistaPortal vistaActiva={vistaActiva} alCambiarVista={cambiarVista} />
+        </div>
 
         <div className="flex items-center gap-2">
           {typeof porcentajeProgreso === 'number' && (
@@ -129,6 +131,15 @@ export const BarraNavegacion = ({
             {menuAbierto ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>
         </div>
+      </div>
+
+      {/* Selector de vista dedicado en mobile para evitar encimamiento */}
+      <div className="border-t border-[#e2e8f6]/70 px-4 py-2 sm:hidden">
+        <SelectorVistaPortal
+          vistaActiva={vistaActiva}
+          alCambiarVista={cambiarVista}
+          anchoCompleto
+        />
       </div>
 
       <nav

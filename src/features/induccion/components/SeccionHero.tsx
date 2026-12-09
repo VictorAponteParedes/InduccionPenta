@@ -12,7 +12,7 @@ export const SeccionHero = () => {
   return (
     <section
       id="inicio"
-      className="relative flex min-h-screen scroll-mt-28 flex-col justify-center overflow-hidden bg-gradient-to-br from-[#e2e8f6] via-[#edf1fa] to-white pt-28 pb-16"
+      className="relative flex min-h-screen scroll-mt-32 flex-col justify-center overflow-hidden bg-gradient-to-br from-[#e2e8f6] via-[#edf1fa] to-white pt-36 pb-16 sm:scroll-mt-28 sm:pt-28"
     >
       <PatronArquitectonico variante="hero" />
 
@@ -41,7 +41,7 @@ export const SeccionHero = () => {
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.3, ease: [0.22, 1, 0.36, 1] }}
-            className="text-5xl font-extrabold tracking-tight text-[#0c2244] sm:text-6xl lg:text-7xl"
+            className="text-[2.15rem] font-extrabold tracking-tight text-[#0c2244] sm:text-6xl lg:text-7xl"
           >
             ¡¡BIENVENIDO/A!!
           </motion.h1>

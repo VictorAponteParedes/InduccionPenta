@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { Building2, Crown, Scale, Users } from 'lucide-react'
+import { Building2, Scale, Users } from 'lucide-react'
 import { EncabezadoSeccion } from '../../../componentes/ui/EncabezadoSeccion'
 import { GERENTE_GENERAL, MIEMBROS_ORGANIGRAMA } from '../data/contenidoPenta'
 import { GRUPO_ORGANIGRAMA } from '../types/induccion'
@@ -29,9 +29,6 @@ export const SeccionOrganigrama = () => {
             whileHover={{ y: -4 }}
             className="relative w-full max-w-sm rounded-2xl bg-gradient-to-br from-[#b91c1c] to-[#991b1b] p-6 text-center text-white shadow-xl shadow-red-900/20"
           >
-            <div className="mx-auto mb-2 flex h-10 w-10 items-center justify-center rounded-full bg-white/15">
-              <Crown className="h-5 w-5" />
-            </div>
             <p className="text-xs font-extrabold tracking-widest text-red-100 uppercase">
               {GERENTE_GENERAL.cargo}
             </p>
