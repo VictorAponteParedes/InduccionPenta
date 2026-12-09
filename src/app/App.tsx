@@ -1,5 +1,4 @@
-import { useMemo } from 'react'
-import { AnimatePresence, motion } from 'framer-motion'
+import { useEffect, useMemo } from 'react'
 import { BarraNavegacion } from '../componentes/layout/BarraNavegacion'
 import { InduccionPage, SECCIONES_INDUCCION } from '../features/induccion'
 import { PreIngresoPage, SECCIONES_PRE_INGRESO } from '../features/pre-ingreso'
@@ -13,10 +12,16 @@ export const App = () => {
     seccionActiva,
     seccionesVisitadas,
     induccionCompletada,
-    setVistaActiva,
     setSeccionActiva,
     completarInduccion,
   } = usePortalStore()
+
+  useEffect(() => {
+    document.title =
+      vistaActiva === VISTA_PORTAL.PRE_INGRESO
+        ? 'Bienvenida | PENTA AZETA'
+        : 'Inducción Corporativa | PENTA AZETA'
+  }, [vistaActiva])
 
   const seccionesActuales =
     vistaActiva === VISTA_PORTAL.PRE_INGRESO ? SECCIONES_PRE_INGRESO : SECCIONES_INDUCCION
@@ -39,41 +44,23 @@ export const App = () => {
   return (
     <div className="min-h-screen bg-white text-[#0c2244]">
       <BarraNavegacion
-        vistaActiva={vistaActiva}
         seccionActiva={seccionActiva}
         secciones={seccionesActuales}
         porcentajeProgreso={porcentajeInduccion}
         completada={induccionCompletada}
-        alCambiarVista={setVistaActiva}
         alSeleccionarSeccion={setSeccionActiva}
       />
 
-      <AnimatePresence mode="wait">
-        {vistaActiva === VISTA_PORTAL.PRE_INGRESO ? (
-          <motion.main
-            key="vista-pre-ingreso"
-            initial={{ opacity: 0, y: 12 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -12 }}
-            transition={{ duration: 0.3 }}
-          >
-            <PreIngresoPage alIrAInduccion={() => setVistaActiva(VISTA_PORTAL.INDUCCION)} />
-          </motion.main>
-        ) : (
-          <motion.div
-            key="vista-induccion"
-            initial={{ opacity: 0, y: 12 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -12 }}
-            transition={{ duration: 0.3 }}
-          >
-            <InduccionPage
-              induccionCompletada={induccionCompletada}
-              alCompletarInduccion={completarInduccion}
-            />
-          </motion.div>
-        )}
-      </AnimatePresence>
+      {vistaActiva === VISTA_PORTAL.PRE_INGRESO ? (
+        <main>
+          <PreIngresoPage />
+        </main>
+      ) : (
+        <InduccionPage
+          induccionCompletada={induccionCompletada}
+          alCompletarInduccion={completarInduccion}
+        />
+      )}
     </div>
   )
 }

@@ -12,7 +12,7 @@ export const SeccionHero = () => {
   return (
     <section
       id="inicio"
-      className="relative flex min-h-screen scroll-mt-32 flex-col justify-center overflow-hidden bg-gradient-to-br from-[#e2e8f6] via-[#edf1fa] to-white pt-36 pb-16 sm:scroll-mt-28 sm:pt-28"
+      className="relative flex min-h-screen scroll-mt-24 flex-col justify-center overflow-hidden bg-gradient-to-br from-[#e2e8f6] via-[#edf1fa] to-white pt-24 pb-16 sm:pt-28"
     >
       <PatronArquitectonico variante="hero" />
 

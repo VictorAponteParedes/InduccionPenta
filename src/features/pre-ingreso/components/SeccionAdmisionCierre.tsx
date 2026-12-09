@@ -1,18 +1,19 @@
 import { motion } from 'framer-motion'
-import { ArrowRight, CheckCircle2, FileSignature, HeartHandshake } from 'lucide-react'
+import { ArrowUp, CheckCircle2, FileSignature, HeartHandshake } from 'lucide-react'
 import { EncabezadoSeccion } from '../../../componentes/ui/EncabezadoSeccion'
+import { LogoPenta } from '../../../componentes/ui/LogoPenta'
 import { PatronArquitectonico } from '../../../componentes/ui/PatronArquitectonico'
 import { DOCUMENTOS_ADMISION } from '../data/contenidoPreIngreso'
 
-interface SeccionAdmisionCierreProps {
-  alIrAInduccion: () => void
-}
+export const SeccionAdmisionCierre = () => {
+  const volverArriba = (): void => {
+    window.scrollTo({ top: 0, behavior: 'smooth' })
+  }
 
-export const SeccionAdmisionCierre = ({ alIrAInduccion }: SeccionAdmisionCierreProps) => {
   return (
     <section
       id="pre-admision"
-      className="relative scroll-mt-28 overflow-hidden bg-gradient-to-b from-[#f3f6fc] via-[#edf1fa] to-[#e2e8f6] pt-24"
+      className="relative scroll-mt-24 overflow-hidden bg-gradient-to-b from-[#f3f6fc] via-[#edf1fa] to-[#e2e8f6] pt-24"
     >
       <div className="mx-auto max-w-5xl px-4 pb-20 sm:px-6 lg:px-8">
         <EncabezadoSeccion
@@ -54,23 +55,27 @@ export const SeccionAdmisionCierre = ({ alIrAInduccion }: SeccionAdmisionCierreP
         >
           <div className="inline-flex items-center gap-2 text-xs font-extrabold tracking-widest text-[#285cb0] uppercase">
             <CheckCircle2 className="h-4 w-4" />
-            <span>¡Todo listo para arrancar!</span>
+            <span>¡Te esperamos!</span>
           </div>
           <h2 className="mt-3 text-4xl font-extrabold tracking-tight text-[#0c2244] sm:text-5xl">
             ¡Muchas Gracias!
           </h2>
           <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-slate-600 sm:text-base">
-            ¿Querés ir conociendo nuestra cultura, los beneficios, el organigrama y los pilares de
-            Penta? Pasá ahora a la Inducción Corporativa.
+            Estamos muy contentos de recibirte en la familia PENTA S.A. Ante cualquier consulta
+            previa a tu ingreso, nuestro equipo de RR.HH. está a tu disposición.
           </p>
+
+          <div className="mt-7 flex justify-center">
+            <LogoPenta tamanio="sm" />
+          </div>
 
           <button
             type="button"
-            onClick={alIrAInduccion}
-            className="group mt-8 inline-flex cursor-pointer items-center gap-3 rounded-full bg-[#0c2244] px-8 py-4 text-sm font-bold text-white shadow-lg shadow-[#0c2244]/25 transition-all hover:-translate-y-0.5 hover:bg-[#1b4587]"
+            onClick={volverArriba}
+            className="mt-8 inline-flex cursor-pointer items-center gap-2 rounded-full border border-[#133263]/20 bg-white px-6 py-3 text-sm font-semibold text-[#0c2244] transition hover:bg-[#f3f6fc]"
           >
-            <span>Ir a la Inducción Corporativa</span>
-            <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+            <ArrowUp className="h-4 w-4" />
+            <span>Volver al inicio</span>
           </button>
         </motion.div>
       </div>

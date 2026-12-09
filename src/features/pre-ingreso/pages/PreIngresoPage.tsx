@@ -4,18 +4,14 @@ import { SeccionDocumentosEntrega } from '../components/SeccionDocumentosEntrega
 import { SeccionExamenEpem } from '../components/SeccionExamenEpem'
 import { SeccionOficinaAzeta } from '../components/SeccionOficinaAzeta'
 
-interface PreIngresoPageProps {
-  alIrAInduccion: () => void
-}
-
-export const PreIngresoPage = ({ alIrAInduccion }: PreIngresoPageProps) => {
+export const PreIngresoPage = () => {
   return (
     <div className="bg-white text-[#0c2244]">
       <HeroPreIngreso />
       <SeccionOficinaAzeta />
       <SeccionExamenEpem />
       <SeccionDocumentosEntrega />
-      <SeccionAdmisionCierre alIrAInduccion={alIrAInduccion} />
+      <SeccionAdmisionCierre />
     </div>
   )
 }
