@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  --color-penta-950: #071326;
+  --color-penta-900: #0c2244;
+  --color-penta-800: #133263;
+  --color-penta-700: #1b4587;
+  --color-penta-600: #285cb0;
+  --color-penta-500: #3d75cc;
+  --color-penta-200: #c5d3eb;
+  --color-penta-100: #e2e8f6;
+  --color-penta-50: #f3f6fc;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #ffffff;
+    color: #0c2244;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+  }
+}
+
+/* Scrollbar corporativo sutil */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f3f6fc;
+}
+::-webkit-scrollbar-thumb {
+  background: #b5c5e2;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #1b4587;
+}
